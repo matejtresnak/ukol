@@ -282,9 +282,9 @@ sudo apt install ubuntu-desktop-minimal -y
 
 Pokud je cílem čistě administrace serveru, doporučuje se:
 
-👉 **MATE** – nejlepší kompromis
+**MATE** – nejlepší kompromis
 
 nebo
 
-👉 **LXDE** – při extrémně nízkých nárocích na výkon.
+**LXDE** – při extrémně nízkých nárocích na výkon.
 
