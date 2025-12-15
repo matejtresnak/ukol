@@ -36,7 +36,7 @@ Tento dokument popisuje tři osvědčená GUI řešení:
 |---------|----------------------|------|------------------------|
 | Náročnost RAM | ~300–400 MB | ~500–600 MB | ~700–1 000+ MB |
 | Náročnost CPU | Velmi nízká | Nízká | Střední |
-| Rychlost | ⚡ Nejrychlejší | Velmi rychlá | Pomalější |
+| Rychlost | Nejrychlejší | Velmi rychlá | Pomalější |
 | Modernost UI | Základní | Klasický desktop | Nejmodernější |
 | Funkce | Minimální | Vyvážené | Velmi široké |
 | Vhodné pro | Starší HW, VM, servery | Administrace, běžná práce | Vývoj, uživatelská práce |
