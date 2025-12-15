@@ -187,7 +187,7 @@ sudo apt install ubuntu-desktop-minimal -y
 - moderní systémové centrum,
 - sandbox aplikací nebo hlubší integraci.
 
-➡️ LXDE nabízí pouze nezbytné minimum.
+LXDE nabízí pouze nezbytné minimum.
 
 ---
 
@@ -198,7 +198,7 @@ sudo apt install ubuntu-desktop-minimal -y
 - správce souborů Caja,
 - vestavěné systémové nástroje (napájení, vzhled, disky, centrum řízení).
 
-➡️ MATE připomíná Windows 7 / GNOME 2.
+MATE připomíná Windows 7 / GNOME 2.
 
 ---
 
@@ -209,7 +209,7 @@ sudo apt install ubuntu-desktop-minimal -y
 - sofistikovaný multitasking a práce s pracovními plochami,
 - hluboká integrace s Waylandem.
 
-➡️ GNOME je funkčně nejpokročilejší, ale nejnáročnější.
+GNOME je funkčně nejpokročilejší, ale nejnáročnější.
 
 ---
 
